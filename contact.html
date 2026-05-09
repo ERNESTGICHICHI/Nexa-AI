@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Nexa AI — book a free 30-minute consultation, send us a message, or find us on WhatsApp. We respond within 24 business hours." />
+  <title>Contact Us | Nexa AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="navbar-brand">
+      <div class="brand-icon">⚡</div>
+      <div class="brand-text">Nexa <span>AI</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary">Get a Free Consultation</a>
+    </div>
+    <button class="hamburger" aria-label="Toggle menu">☰</button>
+  </div>
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-primary">Get a Free Consultation</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span>Contact</span>
+    </nav>
+    <h1>Let's Talk About Your<br />Automation Goals</h1>
+    <p>Book a free 30-minute consultation or send us a message. We respond to every enquiry within 24 business hours.</p>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section>
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Left: Contact Info -->
+      <div class="contact-info">
+        <span class="section-tag">Get in Touch</span>
+        <h2>We'd Love to Hear From You</h2>
+        <p>Whether you have a specific project in mind or just want to explore what automation could do for your business — our team is ready to help.</p>
+
+        <div class="contact-detail">
+          <div class="cd-icon">📧</div>
+          <div class="cd-info">
+            <h4>Email Us</h4>
+            <p><a href="mailto:ernestgichichi@gmail.com">ernestgichichi@gmail.com</a></p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="cd-icon">📱</div>
+          <div class="cd-info">
+            <h4>Call or WhatsApp</h4>
+            <p><a href="tel:+254719818492">+254 719 818 492</a></p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="cd-icon">📍</div>
+          <div class="cd-info">
+            <h4>Location</h4>
+            <p>Nairobi, Kenya<br />Serving East Africa &amp; Beyond</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="cd-icon">🕐</div>
+          <div class="cd-info">
+            <h4>Business Hours</h4>
+            <p>Monday – Friday: 8:00 AM – 6:00 PM EAT<br />Saturday: 9:00 AM – 1:00 PM EAT</p>
+          </div>
+        </div>
+
+        <div class="response-badge">
+          <div class="rb-dot"></div>
+          <p>We respond to all enquiries within 24 business hours</p>
+        </div>
+
+        <!-- Book a Call Box -->
+        <div style="margin-top: 32px; background: var(--bg-light); border-radius: 12px; padding: 28px;">
+          <h3 style="font-size: 18px; margin-bottom: 10px;">📅 Book a Free 30-Minute Call</h3>
+          <p style="color: var(--gray); font-size: 14px; margin-bottom: 20px;">Skip the back-and-forth. Choose a time that works for you and we'll have a focused conversation about your automation needs.</p>
+          <a href="#" class="btn btn-primary" style="width: 100%; justify-content: center;">Schedule a Call</a>
+          <p style="font-size: 12px; color: var(--gray); text-align: center; margin-top: 10px;">Powered by Calendly — no account needed</p>
+        </div>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="contact-form-card">
+        <h3>Send Us a Message</h3>
+        <p>Fill in the form below and one of our automation specialists will be in touch within 24 hours.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name <span style="color: var(--accent);">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Jane Mwangi" required />
+            </div>
+            <div class="form-group">
+              <label for="company">Company Name</label>
+              <input type="text" id="company" name="company" placeholder="Acme Ltd." />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address <span style="color: var(--accent);">*</span></label>
+              <input type="email" id="email" name="email" placeholder="jane@company.co.ke" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp</label>
+              <input type="tel" id="phone" name="phone" placeholder="+254 719 818 492" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service">Service of Interest <span style="color: var(--accent);">*</span></label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a service...</option>
+              <option value="process">Process Automation (RPA &amp; Workflow)</option>
+              <option value="ai">AI &amp; Machine Learning Solutions</option>
+              <option value="integration">Systems Integration</option>
+              <option value="consulting">Automation Consulting &amp; Strategy</option>
+              <option value="other">Not Sure — I Need Advice</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contact-time">Preferred Contact Time</label>
+            <select id="contact-time" name="contactTime">
+              <option value="" disabled selected>Select preferred time...</option>
+              <option value="morning">Morning (8 AM – 12 PM)</option>
+              <option value="afternoon">Afternoon (12 PM – 4 PM)</option>
+              <option value="evening">Late Afternoon (4 PM – 6 PM)</option>
+              <option value="anytime">Anytime</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us About Your Project <span style="color: var(--accent);">*</span></label>
+            <textarea id="message" name="message" placeholder="Briefly describe the process you'd like to automate or the challenge you're facing. The more detail you share, the better we can prepare for our call..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg form-submit">Send Message →</button>
+          <p class="form-promise">🔒 Your information is safe. We never share your data with third parties.</p>
+        </form>
+        <div id="formSuccess" class="form-success">
+          ✅ Thank you! Your message has been received. We'll be in touch within 24 business hours.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="bg-light" style="padding: 60px 0;">
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 40px;">
+      <span class="section-tag">Why Choose Us</span>
+      <h2 style="margin-top: 12px;">What to Expect When You Work With Us</h2>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; max-width: 900px; margin: 0 auto;">
+      <div class="anim-card" style="text-align: center; padding: 24px;">
+        <div style="font-size: 40px; margin-bottom: 12px;">⚡</div>
+        <h3 style="font-size: 16px; margin-bottom: 8px;">Fast Turnaround</h3>
+        <p style="color: var(--gray); font-size: 14px; margin: 0;">Starter projects launch in 2–3 weeks. We move fast without cutting corners.</p>
+      </div>
+      <div class="anim-card" style="text-align: center; padding: 24px;">
+        <div style="font-size: 40px; margin-bottom: 12px;">🎯</div>
+        <h3 style="font-size: 16px; margin-bottom: 8px;">Results-Focused</h3>
+        <p style="color: var(--gray); font-size: 14px; margin: 0;">We define success metrics upfront and only sign off when they're achieved.</p>
+      </div>
+      <div class="anim-card" style="text-align: center; padding: 24px;">
+        <div style="font-size: 40px; margin-bottom: 12px;">🤝</div>
+        <h3 style="font-size: 16px; margin-bottom: 8px;">Long-Term Partnership</h3>
+        <p style="color: var(--gray); font-size: 14px; margin: 0;">95% of our clients stay with us. We grow your automation as your business grows.</p>
+      </div>
+      <div class="anim-card" style="text-align: center; padding: 24px;">
+        <div style="font-size: 40px; margin-bottom: 12px;">🌍</div>
+        <h3 style="font-size: 16px; margin-bottom: 8px;">Local Expertise</h3>
+        <p style="color: var(--gray); font-size: 14px; margin: 0;">We understand the East African business landscape and build solutions that work here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Not Ready to Commit Yet?</h2>
+    <p>That's completely fine. Download our free Automation Audit Template and start identifying the best opportunities in your own business — no obligation required.</p>
+    <div class="cta-btns">
+      <a href="#" class="btn btn-white btn-lg">Download Free Audit Template</a>
+      <a href="services.html" class="btn btn-outline-white btn-lg">Explore Our Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand-row">
+          <div class="brand-icon">⚡</div>
+          <div class="brand-text">Nexa <span>AI</span></div>
+        </div>
+        <p class="about-text">We design and implement automation systems that save time, reduce errors, and cut operational costs for businesses across East Africa and beyond.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html#process">Process Automation</a></li>
+          <li><a href="services.html#ai">AI &amp; ML Solutions</a></li>
+          <li><a href="services.html#integration">Systems Integration</a></li>
+          <li><a href="services.html#consulting">Consulting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:ernestgichichi@gmail.com">ernestgichichi@gmail.com</a></li>
+          <li><a href="tel:+254719818492">+254 719 818 492</a></li>
+          <li>Nairobi, Kenya</li>
+          <li>East Africa &amp; Beyond</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Nexa AI. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
